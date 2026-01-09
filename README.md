@@ -12,4 +12,4 @@ Duration:4 weeks
 
 Mentor:Neela Santhosh
 
-OUTPUT:
+OUTPUT:https://github.com/Aashi0105/OPTIMIZATION_MODEL/issues/1#issue-3797730733
